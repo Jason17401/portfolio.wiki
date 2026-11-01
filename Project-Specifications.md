@@ -1,0 +1,56 @@
+### Roadmap
+
+- [x] Project Setup
+  - [x] Installation and Dependencies
+  - [x] Development Tools
+  - [x] Deployment on Vercel
+  - [x] Initial CI Workflow
+- [ ] Software Achitecture Design
+  - [ ] Directories Structure
+  - [ ] Data Types
+- [ ] Core Components
+  - [ ] Root Layout
+  - [ ] Header
+  - [ ] Footer
+  - [ ] Home Page
+    - [ ] My Introduction
+    - [ ] Featured Project
+    - [ ] Mini Project List
+  - [ ] List of Projects Page
+    - [ ] Project List
+    - [ ] Filter List Action
+  - [ ] Individual Projects Page
+    - [ ] Content Layout
+    - [ ] Editable Content (Per Project)
+  - [ ] About Page
+    - [ ] Content Layout
+    - [ ] My Information
+  - [ ] Contact Page
+    - [ ] Contact Form
+- [ ] Data Implementation
+  - [ ] Database Integration
+  - [ ] Data Schemas
+  - [ ] Data Access Endpoints
+- [ ] Authentication and User Admin
+  - [ ] Sign In Page
+  - [ ] User Authentication with GitHub
+  - [ ] Projects Settings Page
+  - [ ] Project Content Editing Page
+- [ ] Polishing Standards
+  - [ ] Accessibility Implementation
+  - [ ] Error Pages
+  - [ ] Loading Component Skeletons
+- [ ] Test Suites
+  - [ ] Unit Tests
+  - [ ] Integration Tests
+  - [ ] Include Test into CI Action
+
+### Features
+
+- [ ] My Introduction
+- [ ] Project List
+- [ ] Individual Projects Case Study
+- [ ] About Me
+- [ ] Contact Form
+- [ ] Sign In Authentication
+- [ ] On-site Project Editing
